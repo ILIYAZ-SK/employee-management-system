@@ -1,0 +1,21 @@
+{
+  "name": "employee-management-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/config/database.js && node --check src/controllers/employeeController.js && node --check src/controllers/healthController.js && node --check src/middleware/errorHandler.js && node --check src/middleware/notFound.js && node --check src/models/Employee.js && node --check src/routes/employeeRoutes.js && node --check src/routes/healthRoutes.js && node --check src/utils/employeeInput.js && node --check test/employeeApi.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^9.13.4"
+  }
+}
